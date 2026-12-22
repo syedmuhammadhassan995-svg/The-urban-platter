@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Urban Platter | Fine Dining</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>THE URBAN PLATTER</h1>
+        <p>A Taste Worth Remembering</p>
+
+        <!-- NAVIGATION -->
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">Our Story</a>
+            <a href="#menu">Our Menu</a>
+            <a href="#reservation">Reservations</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME SECTION -->
+        <section id="home">
+            <h2>Welcome to The Urban Platter</h2>
+
+            <p>
+                Experience exceptional flavours, fresh ingredients
+                and unforgettable dining moments.
+            </p>
+
+            <a href="#menu">Explore Our Menu</a>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+            <h2>Our Story</h2>
+
+            <p>
+                The Urban Platter brings people together through
+                delicious food and memorable experiences.
+                We combine traditional recipes with modern cooking
+                to create something special for everyone.
+            </p>
+        </section>
+
+        <!-- MENU SECTION -->
+        <section id="menu">
+            <h2>Our Signature Dishes</h2>
+
+            <div class="menu-container">
+
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=500"
+                         alt="Grilled chicken with vegetables">
+
+                    <h3>Grilled Chicken Steak</h3>
+                    <p>Juicy grilled chicken served with fresh vegetables.</p>
+                    <h4>Rs. 1,250</h4>
+                </div>
+
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=500"
+                         alt="Creamy pasta dish">
+
+                    <h3>Creamy Alfredo Pasta</h3>
+                    <p>Rich creamy sauce with perfectly cooked pasta.</p>
+                    <h4>Rs. 950</h4>
+                </div>
+
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500"
+                         alt="Fresh gourmet burger">
+
+                    <h3>Urban Classic Burger</h3>
+                    <p>A delicious burger with fresh lettuce and cheese.</p>
+                    <h4>Rs. 850</h4>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- RESERVATION SECTION -->
+        <section id="reservation">
+            <h2>Book Your Table</h2>
+
+            <p>Plan your next dining experience with us.</p>
+
+            <form id="reservationForm">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name"
+                       placeholder="Enter your name" required>
+
+                <br><br>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email"
+                       placeholder="Enter your email" required>
+
+                <br><br>
+
+                <label for="date">Reservation Date:</label>
+                <input type="date" id="date" required>
+
+                <br><br>
+
+                <label for="guests">Number of Guests:</label>
+                <input type="number" id="guests"
+                       min="1" max="20" required>
+
+                <br><br>
+
+                <button type="submit">Book Now</button>
+
+                <p id="formMessage" style="color: green;"></p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>The Urban Platter</h3>
+
+        <p>Location: Karachi, Pakistan</p>
+        <p>Email: info@urbanplatter.com</p>
+        <p>Phone: 0300-1234567</p>
+
+        <p>&copy; 2026 The Urban Platter. All Rights Reserved.</p>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

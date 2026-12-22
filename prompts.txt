@@ -1,0 +1,59 @@
+
+PROJECT: THE URBAN PLATTER
+
+1. BUSINESS IDENTITY PROMPT
+
+Create a professional identity for a premium restaurant
+named "The Urban Platter".
+
+The restaurant should have an elegant and modern atmosphere.
+Use forest green, cream and gold as the main brand colours.
+Create the tagline "A Taste Worth Remembering".
+
+2. WEBSITE CONTENT PROMPT
+
+Generate professional website content for The Urban Platter.
+
+Include:
+- A welcoming homepage introduction.
+- An attractive Our Story section.
+- A description of the restaurant's dining experience.
+- A reservation section.
+- Professional contact information.
+
+Use simple, attractive and engaging English.
+
+3. MENU DESCRIPTION PROMPT
+
+Generate descriptions for three signature restaurant dishes:
+
+- Grilled Chicken Steak
+- Creamy Alfredo Pasta
+- Urban Classic Burger
+
+Write short and appealing descriptions for each dish.
+Include reasonable prices in Pakistani Rupees.
+
+4. DESIGN PROMPT
+
+Suggest an elegant restaurant website design using
+HTML5 and CSS3.
+
+Use forest green, cream and gold.
+Include a navigation bar, food cards, reservation form
+and footer.
+
+Make the website responsive for mobile devices.
+
+5. JAVASCRIPT PROMPT
+
+Create a simple JavaScript reservation form.
+
+The form should:
+- Collect customer name and email.
+- Collect reservation date and number of guests.
+- Validate empty fields.
+- Display a confirmation message after submission.
+- Prevent the page from refreshing.
+
+Use DOM manipulation and event handling.
